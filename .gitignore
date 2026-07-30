@@ -1,0 +1,115 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# IDE
+.claude/
+.tmp
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch Models & Checkpoints
+*.pth
+*.pt
+*.pkl
+*.ckpt
+checkpoints/
+!checkpoints/.gitkeep
+
+# Training Logs & Runs
+runs/
+logs/
+wandb/
+*.log
+tensorboard/
+
+# ONNX Models
+*.onnx
+
+# Data Files (Large)
+data/
+data/*.txt
+data/*.json
+data/*.jsonl
+data/*.csv
+data/*.tsv
+data/*.m2
+data/*.xml
+!data/.gitkeep
+!data/sample_train.txt
+
+# Tokenizer Files
+data/tokenizer.model
+data/tokenizer.vocab
+
+# Environment & Secrets
+.env
+*.env
+secrets/
+credentials.json
+config.local.py
+
+# OS Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Coverage Reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Byte-compiled Python
+*.pyc
+*.pyo
+*.pyd
